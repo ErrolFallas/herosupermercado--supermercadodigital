@@ -1,0 +1,164 @@
+/* =========================
+   FONDO GENERAL
+========================= */
+.perfil-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8fafc;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* =========================
+   TARJETA PRINCIPAL
+========================= */
+.perfil-card {
+  width: 900px;
+  padding: 60px;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.35);
+  position: relative;
+}
+
+/* Línea superior */
+.perfil-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(90deg, #7c3aed, #a855f7, #c084fc);
+  border-radius: 24px 24px 0 0;
+}
+
+/* =========================
+   CONTENEDOR USUARIOS
+========================= */
+.perfil-info {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* =========================
+   BLOQUE USUARIO (ESCALABLE)
+========================= */
+.perfil-info > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 30px;
+  padding: 30px 0;
+  border-bottom: 1px solid #ece9f5;
+}
+
+.perfil-info > div:last-child {
+  border-bottom: none;
+}
+
+/* =========================
+   COLUMNA IZQUIERDA
+========================= */
+.perfil-info > div {
+  align-items: center;
+}
+
+/* Control preciso del espacio entre datos */
+.perfil-info > div {
+  row-gap: 6px; /* Espacio vertical interno más compacto */
+}
+
+.perfil-info > div p {
+  margin: 0; /* Eliminamos márgenes por defecto */
+  line-height: 1.5;
+}
+
+/* Un pequeño respiro después del nombre */
+.perfil-info > div p:first-child {
+  margin-bottom: 8px;
+}
+
+/* Nombre */
+.perfil-info > div p:first-child {
+  font-size: 26px;
+  font-weight: 800;
+  color: #15803d;
+  margin-bottom: 8px;
+}
+
+/* Badge ahora debajo del nombre */
+.perfil-info > div p:first-child::after {
+  content: " Usuario Activo";
+  display: inline-block;
+  margin-left: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #dcfce7;
+color: #15803d;
+border: 1px solid #86efac;
+}
+
+/* Datos */
+.perfil-info > div p:not(:first-child) {
+  font-size: 15px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* =========================
+   BOTÓN EDITAR CON SVG
+========================= */
+.botonEditarUsuario {
+  justify-self: end;
+  align-self: center;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: none;
+
+  background: linear-gradient(135deg, #15803d, #22c55e);
+  color: white;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+
+  box-shadow: 0 10px 25px rgba(21, 128, 61, 0.4);
+}
+
+.botonEditarUsuario:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(21, 128, 61, 0.6);
+}
+
+/* Icono SVG insertado con pseudo-elemento */
+.botonEditarUsuario::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  background-image: url("data:image/svg+xml,%3Csvg fill='white' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm18-11.5a1 1 0 0 0 0-1.41l-1.34-1.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75L21 5.75z'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+/* Fuerza TODOS los párrafos a la columna izquierda */
+.perfil-info > div p {
+  grid-column: 1;
+}
+
+/* El botón SIEMPRE en la columna derecha */
+.botonEditarUsuario {
+  grid-column: 2;
+  justify-self: end;
+  align-self: center;
+}

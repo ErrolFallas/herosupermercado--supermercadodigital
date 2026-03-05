@@ -1,0 +1,25 @@
+{
+  "usuario": [
+    {
+      "id": "4d0a",
+      "nombre": "errol",
+      "correo": "errol@gmail.com",
+      "contraseña": "123456",
+      "rol": "Admin"
+    },
+    {
+      "id": "2004",
+      "nombre": "momo",
+      "correo": "momo@gmail.com",
+      "contraseña": "123456",
+      "rol": "Cliente"
+    },
+    {
+      "id": "10d2",
+      "nombre": "sarai",
+      "correo": "sarsteph03@gmail.com",
+      "contraseña": "123456",
+      "rol": "Cliente"
+    }
+  ]
+}

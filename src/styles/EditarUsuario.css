@@ -1,0 +1,129 @@
+/* Fondo elegante con degradado cálido */
+.editar-usuario-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #15803d, #22c55e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  position: relative;
+}
+
+/* Tarjeta principal con profundidad */
+.editar-usuario-section {
+  background: #ffffff;
+  padding: 45px 40px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.08),
+    0 5px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(8px);
+  transition: 0.3s ease;
+}
+
+/* Pequeño efecto hover tarjeta */
+.editar-usuario-section:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.12),
+    0 10px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Título elegante */
+.editar-usuario-title {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #15803d;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Agrupación */
+.editar-usuario-section div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.editar-usuario-section label {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Inputs con estilo moderno */
+.editar-usuario-section input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d6d3d1;
+  font-size: 14px;
+  background-color: #fafaf9;
+  transition: all 0.25s ease;
+}
+
+/* Focus elegante */
+.editar-usuario-section input:focus {
+  border-color: #15803d;
+box-shadow: 0 0 0 4px rgba(21, 128, 61, 0.15);
+  background-color: #ffffff;
+  outline: none;
+}
+
+/* Botones */
+.editar-usuario-buttons {
+  display: flex;
+  gap: 14px;
+  margin-top: 15px;
+}
+
+/* Base botón */
+.editar-usuario-btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Guardar */
+.guardar-btn {
+  background: linear-gradient(135deg, #15803d, #22c55e);
+}
+
+.guardar-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 18px rgba(21, 128, 61, 0.35);
+}
+
+/* Cancelar */
+.cancelar-btn {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+}
+
+.cancelar-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 18px rgba(185, 28, 28, 0.35);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .editar-usuario-section {
+    padding: 35px 25px;
+  }
+
+  .editar-usuario-buttons {
+    flex-direction: column;
+  }
+}

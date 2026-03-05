@@ -1,0 +1,153 @@
+/* ============================= */
+/*        REGISTRO FINAL ESTABLE */
+/* ============================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+
+/* ESTRUCTURA */
+
+.registro-container {
+    min-height: 100vh;
+}
+
+.registro-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.registro-main,
+.registro-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* CARD */
+
+.registro-card {
+    width: 100%;
+    max-width: 470px;
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 22px;
+    box-shadow:
+        0 40px 80px rgba(0, 0, 0, 0.25),
+        0 0 40px rgba(255, 0, 128, 0.15);
+}
+
+/* HEADER */
+
+.registro-header-container {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.registro-header-container h2 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #15803d;
+}
+
+/* BODY */
+
+.registro-body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* INPUT GROUP */
+
+.registro-field-container {
+    position: relative;
+    margin-bottom: 1.6rem;
+}
+
+/* LABEL FIJO ARRIBA */
+
+.registro-field-container label {
+    position: absolute;
+    top: -9px;
+    left: 14px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #ff0080;
+    background: #ffffff;
+    padding: 0 6px;
+    border-radius: 100px;
+    letter-spacing: 0.5px;
+}
+
+/* INPUT */
+
+.registro-field-container input {
+    width: 100%;
+    height: 55px;
+    padding: 1rem;
+    border-radius: 14px;
+    border: 1.5px solid #dcdcdc;
+    background: #f9f9fb;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.registro-field-container input:focus {
+    border-color: #ff0080;
+    background: #ffffff;
+    box-shadow:
+        0 0 0 4px rgba(255, 0, 128, 0.15),
+        inset 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* BOTONES */
+
+.registro-boton-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.registro-boton-container button:first-child {
+    height: 55px;
+    border-radius: 16px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ff0080, #ff4ecd);
+    box-shadow: 0 15px 25px rgba(255, 0, 128, 0.4);
+    transition: all 0.3s ease;
+}
+
+.registro-boton-container button:first-child:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 35px rgba(255, 0, 128, 0.5);
+}
+
+.registro-boton-container button:last-child {
+    height: 50px;
+    border-radius: 16px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    background: transparent;
+    border: 2px solid #ff0080;
+    color: #ff0080;
+    transition: all 0.3s ease;
+}
+
+.registro-boton-container button:last-child:hover {
+    background: #ff0080;
+    color: white;
+    box-shadow: 0 10px 25px rgba(255, 0, 128, 0.3);
+}
